@@ -1,0 +1,6 @@
+id,type,capacity,lat,lon
+A1,ambulance,2,17.710,83.306
+A2,ambulance,4,17.743,83.230
+F1,fire,10,17.722,83.300
+R1,rescue,6,17.730,83.320
+P1,police,10,17.727,83.305

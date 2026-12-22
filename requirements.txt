@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+scipy
+folium
+streamlit-folium
+scikit-learn
+streamlit_js_eval
